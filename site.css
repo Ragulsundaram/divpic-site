@@ -872,6 +872,7 @@ footer.site { border-top: 1px solid var(--line); padding: 40px 0 56px; color: va
 footer.site .wrap { display: flex; flex-wrap: wrap; gap: 16px 32px; align-items: center; }
 footer.site nav { display: flex; gap: 24px; margin-left: auto; flex-wrap: wrap; }
 footer.site a { text-decoration: none; }
+footer.site span a { text-decoration: underline; text-underline-offset: 3px; }
 footer.site a:hover { color: var(--ink); }
 
 /* ---------- Changelog: a timeline of releases, version and date on the left, changes on the right ---------- */
